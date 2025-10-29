@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Бір мақсат – бір мүдде</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2471a3">
+<style>
+  body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #eaf2f8, #fef9e7);
+    margin: 0;
+    color: #333;
+  }
+  header {
+    background: #2471a3;
+    color: white;
+    text-align: center;
+    padding: 1.2em;
+  }
+  section {
+    margin: 1em;
+    padding: 1em;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  h2 { color: #1a5276; }
+  .quote {
+    border-left: 4px solid #2471a3;
+    padding-left: 10px;
+    font-style: italic;
+  }
+  footer {
+    text-align: center;
+    padding: 1em;
+    font-size: 0.9em;
+    background: #f2f4f4;
+  }
+  .btn {
+    display: inline-block;
+    background: #2471a3;
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Бір мақсат – бір мүдде</h1>
+  <p>Ата-ана • Мектеп • Оқушы</p>
+</header>
+
+<section>
+  <h2>Мақсаты</h2>
+  <p>Ата-ана, мектеп және оқушы арасындағы серіктестікті нығайту, ортақ мақсатта бала тәрбиесіне бағытталған ынтымақтастық орнату.</p>
+</section>
+
+<section>
+  <h2>Бағдарлама барысы</h2>
+  <ul>
+    <li>🔹 <a href="ata-ana.html">Ата-ананың ойы – «Балам – өмірімнің жалғасы»</a></li>
+    <li>🔹 <a href="mugalim.html">Мұғалімнің сөзі – «Ұстаз – жүректен жүрекке жол»</a></li>
+    <li>🔹 <a href="okushy.html">Оқушының монологы – «Менің екі қанатым бар...»</a></li>
+    <li>🔹 <a href="dialog.html">Үштік диалог – «Бір мақсат – бір мүдде!»</a></li>
+    <li>🔹 Абайдың нақылдары мен өлеңдері</li>
+    <li>🔹 Қорытынды ән – «Көзімнің қарасы»</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Абайдың даналық сөздері</h2>
+  <p class="quote">«Адам баласы адам баласынан ақыл, ғылым, ар, мінез деген нәрселермен озады.»</p>
+  <p class="quote">«Жас бала – жаңа өскен жас шыбық сияқты, қай бағытқа исең, солай өседі.»</p>
+  <p class="quote">«Сен де бір кірпіш дүниеге, кетігін тап та, бар қалан!»</p>
+</section>
+
+<section>
+  <h2>Қорытынды</h2>
+  <p>Бәрі бірге: <b>«Бір мақсат – бір мүдде! Бақытты бала үшін!»</b></p>
+  <audio controls>
+    <source src="Abai - kozimnin karasy.mp3" type="audio/mpeg">
+    Сіздің браузеріңіз аудио ойнатуды қолдамайды.
+  </audio>
+</section>
+
+<footer>
+  <p>Қарақия ауданы бойынша QaraqiaUnity командасының жобасы</p>
+  <p>© 2025. Мектеп пен отбасы ынтымақтастығы бағдарламасы</p>
+</footer>
+
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js');
+  }
+</script>
+<audio id="abaySong" autoplay loop>
+  <source src="Abai - kozimnin karasy.mp3" type="audio/mpeg">
+  Сіздің браузеріңіз аудио ойнатуды қолдамайды.
+</audio>
+
+<script>
+  // 🔹 Кей браузерлер (мысалы Chrome) автоматты ойнатуға тыйым салады.
+  // Сондықтан дыбыс тек қолданушы бір рет басқаннан кейін қосылады.
+  document.addEventListener("click", function() {
+    const audio = document.getElementById("abaySong");
+    audio.volume = 0.3;
+    audio.play();
+  }, { once: true });
+</script>
+</body>
+</html>
